@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Aspire.Hosting.Azure.Language.Containers/Aspire.Hosting.Azure.Language.Containers.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Aspire.Hosting.Azure.Language.Containers.Tests/Aspire.Hosting.Azure.Language.Containers.Tests.csproj" />
+  </Folder>
+</Solution>

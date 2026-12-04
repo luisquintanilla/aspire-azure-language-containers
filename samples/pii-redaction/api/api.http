@@ -1,0 +1,10 @@
+### All data below is fictitious (Contoso, example.com, and reserved 555-01xx numbers).
+### Use the "api" endpoint URL shown in the Aspire dashboard.
+@api = http://localhost:5080
+
+POST {{api}}/redact
+Content-Type: application/json
+
+{
+  "text": "Contoso employee Jane Doe can be reached at 555-0100 or jane.doe@example.com."
+}
